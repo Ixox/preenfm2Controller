@@ -1,0 +1,16 @@
+build/
+Builds/
+JuceLibraryCode/
+*.jucer
+
+.DS_Store
+xcuserdata/
+*.vcxproj.user
+*.suo
+.vs/
+.idea/
+.vscode/
+*~
+
+compile_commands.json
+CMakeUserPresets.json
